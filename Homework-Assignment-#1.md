@@ -1,0 +1,1 @@
+Your mobile application will have one page. You must design what components will make up your screen. Have a look at the nativescript components page (https://nativescript-vue.org/en/docs/introduction/) and look at the ELEMENTS:COMPONENTS list on the left. In your notebook draw a picture of your layout and name the components you wish to use on your app page!
